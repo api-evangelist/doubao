@@ -79,17 +79,36 @@ Everything profiled for ByteDance Doubao is published on APIs.io rather than in 
 - [ByteDance Doubao Embeddings API](https://apis.io/apis/doubao/doubao-embeddings-api/) — The Embeddings API from ByteDance Doubao — 1 operation(s) for embeddings.
 - [ByteDance Doubao Images API](https://apis.io/apis/doubao/doubao-images-api/) — The Images API from ByteDance Doubao — 1 operation(s) for images.
 - [ByteDance Doubao Videos API](https://apis.io/apis/doubao/doubao-videos-api/) — The Videos API from ByteDance Doubao — 2 operation(s) for videos.
-- [ByteDance Doubao Chat Completions API](https://apis.io/apis/doubao/doubao-chat-completions-api/) — The Chat Completions API from ByteDance Doubao — 1 operation(s) for chat completions.
+- [ByteDance Doubao Chat Completions API](https://apis.io/apis/doubao/doubao-chat-completions-api/) — The Chat Completions API from ByteDance Doubao, for chat completions.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Doubao Webhooks](https://apis.io/asyncapis/doubao/doubao-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Doubao Agentic Access](https://apis.io/agentic-access/doubao/doubao-agentic-access/)
+- [ByteDance Doubao Agentic Access](https://apis.io/agentic-access/doubao/doubao-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [ChatCompletionRequest](https://apis.io/schemas/doubao/doubao-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/doubao/doubao-chat-completion-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Doubao Context](https://apis.io/jsonld/doubao/doubao-context/)
 
 #### Collections (6)
 
@@ -102,31 +121,37 @@ Postman and Open Collection request collections.
 - [Volcano Engine Ark API (Doubao) Batch Images API](https://apis.io/collections/doubao/open-doubao-images-api/)
 - [Volcano Engine Ark API (Doubao) Batch Videos API](https://apis.io/collections/doubao/open-doubao-videos-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ByteDance Doubao API Rules](https://apis.io/rules/doubao/doubao-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Doubao Authentication](https://apis.io/security/doubao/doubao-authentication/)
-- [Doubao Domain Security](https://apis.io/security/doubao/doubao-domain-security/)
-- [Doubao Vulnerability Disclosure](https://apis.io/security/doubao/doubao-vulnerability-disclosure/)
+- [ByteDance Doubao Authentication](https://apis.io/security/doubao/doubao-authentication/)
+- [ByteDance Doubao Domain Security](https://apis.io/security/doubao/doubao-domain-security/)
+- [ByteDance Doubao Vulnerability Disclosure](https://apis.io/security/doubao/doubao-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Doubao Plans Pricing](https://apis.io/plans/doubao/doubao-plans-pricing/)
+- [ByteDance Doubao Plans Pricing](https://apis.io/plans/doubao/doubao-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Doubao Rate Limits](https://apis.io/rate-limits/doubao/doubao-rate-limits/)
+- [ByteDance Doubao Rate Limits](https://apis.io/rate-limits/doubao/doubao-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Doubao Finops](https://apis.io/finops/doubao/doubao-finops/)
+- [ByteDance Doubao Finops](https://apis.io/finops/doubao/doubao-finops/)
 
 ## Where to find this API
 
@@ -134,22 +159,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.volcengine.com/product/doubao)
 - [Documentation](https://www.volcengine.com/docs/82379)
+- [Getting started](https://docs.volcengine.com/docs/ark/quick-start?lang=zh)
 - [Blog](https://www.volcengine.com/blog/)
+- [Privacy policy](https://docs.volcengine.com/docs/privacy-computing-platform?lang=zh)
+- [Status](https://status.volcengine.com/)
 
 ## API Evangelist rating
 
-**Kin Score 27.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 52.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +188,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -172,6 +200,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — AI & Biometrics
 
