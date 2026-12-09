@@ -79,7 +79,7 @@ Everything profiled for ByteDance Doubao is published on APIs.io rather than in 
 - [ByteDance Doubao Embeddings API](https://apis.io/apis/doubao/doubao-embeddings-api/) — The Embeddings API from ByteDance Doubao — 1 operation(s) for embeddings.
 - [ByteDance Doubao Images API](https://apis.io/apis/doubao/doubao-images-api/) — The Images API from ByteDance Doubao — 1 operation(s) for images.
 - [ByteDance Doubao Videos API](https://apis.io/apis/doubao/doubao-videos-api/) — The Videos API from ByteDance Doubao — 2 operation(s) for videos.
-- [ByteDance Doubao Chat Completions API](https://apis.io/apis/doubao/doubao-chat-completions-api/) — The Chat Completions API from ByteDance Doubao, for chat completions.
+- [ByteDance Doubao Chat Completions API](https://apis.io/apis/doubao/doubao-chat-completions-api/) — The Chat Completions API from ByteDance Doubao — 1 operation(s) for chat completions.
 
 ### Published properties
 
